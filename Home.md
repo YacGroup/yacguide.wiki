@@ -8,4 +8,4 @@
 4. When being asked for creating an Android Studio project, click Yes and finish project creation
 5. Check out [https://developer.android.com/studio/run/device](https://developer.android.com/studio/run/device) for how to push the stuff to your device.
 
-There is also a build available for Android version 6 which can be downloaded and installed directly on your device without the caring about the stuff above. The file is located here: app/build/yacguide_alpha_android-v6.apk
+There is also a build available for Android version 6 which can be downloaded and installed directly on your device without caring about the stuff above. The file is located here: app/build/yacguide_alpha_android-v6.apk
