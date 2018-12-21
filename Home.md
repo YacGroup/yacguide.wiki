@@ -1,11 +1,14 @@
 # Welcome to the yacguide wiki!
 
-## How to setup
+## For developers
 1. Go to "Clone or download" in the GitHub repository and copy repository url (https://github.com/paetz/yacguide.git)
 1. Download and install Android Studio: [https://developer.android.com/studio/](https://developer.android.com/studio/)
 2. In the welcome window of Android Studio choose "Check out project from Version Control"
 3. Choose "git" and paste repository url
 4. When being asked for creating an Android Studio project, click Yes and finish project creation
 5. Check out [https://developer.android.com/studio/run/device](https://developer.android.com/studio/run/device) for how to push the stuff to your device.
+6. If creating a new signed release (.apk) please use the provided keystore and the corresponding passwords.
 
-There is also a build available for Android version 6 which can be downloaded and installed directly on your device without caring about the stuff above. The file is located here: app/build/yacguide_alpha_android-v6.apk
+## For users
+1. On your device open a browser and download https://github.com/paetz/yacguide/blob/master/app/release/android-v6/app-release.apk
+2. Enable "Install from unknown sources" and click on the .apk file to install it. Note: There seems to be a problem with the mobile version of github resulting in a corrupt .apk file. However, a workaround is to go to the desktop version of github and download it from there.
